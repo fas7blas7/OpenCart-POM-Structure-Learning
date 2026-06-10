@@ -1,5 +1,4 @@
-﻿
-using TestProject.Core;
+﻿using TestProject.Core;
 using TestProject.Pages;
 
 namespace TestProject.Tests

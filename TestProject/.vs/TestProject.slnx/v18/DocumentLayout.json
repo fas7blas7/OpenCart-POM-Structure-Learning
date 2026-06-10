@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\tests\\carttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:tests\\carttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\pages\\cartpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:pages\\cartpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\pages\\checkoutpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:pages\\checkoutpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\tests\\checkouttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:tests\\checkouttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\pages\\cartpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:pages\\cartpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -25,47 +25,51 @@
           "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "CartPage.cs",
               "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CartPage.cs",
               "RelativeDocumentMoniker": "Pages\\CartPage.cs",
               "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CartPage.cs",
               "RelativeToolTip": "Pages\\CartPage.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAxwB8AAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAA5wCcAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-09T16:48:25.64Z",
+              "WhenOpened": "2026-06-10T15:05:56.081Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CartTests.cs",
-              "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\CartTests.cs",
-              "RelativeDocumentMoniker": "Tests\\CartTests.cs",
-              "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\CartTests.cs",
-              "RelativeToolTip": "Tests\\CartTests.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAwwGAAAAAZAAAAAAAAAA==",
+              "Title": "CheckoutPage.cs",
+              "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CheckoutPage.cs",
+              "RelativeDocumentMoniker": "Pages\\CheckoutPage.cs",
+              "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CheckoutPage.cs",
+              "RelativeToolTip": "Pages\\CheckoutPage.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwDIAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-09T16:48:20.523Z",
+              "WhenOpened": "2026-06-10T15:00:18.049Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "CheckoutTests.cs",
               "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\CheckoutTests.cs",
               "RelativeDocumentMoniker": "Tests\\CheckoutTests.cs",
               "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\CheckoutTests.cs",
               "RelativeToolTip": "Tests\\CheckoutTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAcwFYAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-09T16:48:13.305Z",
+              "WhenOpened": "2026-06-10T14:59:49.333Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
             }
           ]
         }
