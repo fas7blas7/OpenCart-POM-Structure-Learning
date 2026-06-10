@@ -166,3 +166,4 @@ C:\Users\skyli\Desktop\POM Project\TestProject\obj\Debug\net8.0\refint\TestProje
 C:\Users\skyli\Desktop\POM Project\TestProject\obj\Debug\net8.0\TestProject.pdb
 C:\Users\skyli\Desktop\POM Project\TestProject\obj\Debug\net8.0\TestProject.genruntimeconfig.cache
 C:\Users\skyli\Desktop\POM Project\TestProject\obj\Debug\net8.0\ref\TestProject.dll
+C:\Users\skyli\Desktop\POM Project\TestProject\obj\Debug\net8.0\TestProject.sourcelink.json
