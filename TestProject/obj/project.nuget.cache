@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "je438mF+sLk=",
+  "dgSpecHash": "ZbkuOLP4m/o=",
   "success": true,
   "projectFilePath": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\TestProject.csproj",
   "expectedPackageFiles": [
@@ -22,9 +22,11 @@
     "C:\\Users\\skyli\\.nuget\\packages\\nunit\\4.6.1\\nunit.4.6.1.nupkg.sha512",
     "C:\\Users\\skyli\\.nuget\\packages\\nunit.analyzers\\4.14.0\\nunit.analyzers.4.14.0.nupkg.sha512",
     "C:\\Users\\skyli\\.nuget\\packages\\nunit3testadapter\\6.2.0\\nunit3testadapter.6.2.0.nupkg.sha512",
+    "C:\\Users\\skyli\\.nuget\\packages\\selenium.chrome.webdriver\\85.0.0\\selenium.chrome.webdriver.85.0.0.nupkg.sha512",
     "C:\\Users\\skyli\\.nuget\\packages\\selenium.support\\4.44.0\\selenium.support.4.44.0.nupkg.sha512",
     "C:\\Users\\skyli\\.nuget\\packages\\selenium.webdriver\\4.44.0\\selenium.webdriver.4.44.0.nupkg.sha512",
     "C:\\Users\\skyli\\.nuget\\packages\\selenium.webdriver.waitextensions\\2.0.0\\selenium.webdriver.waitextensions.2.0.0.nupkg.sha512",
+    "C:\\Users\\skyli\\.nuget\\packages\\seleniumextras.waithelpers\\1.0.2\\seleniumextras.waithelpers.1.0.2.nupkg.sha512",
     "C:\\Users\\skyli\\.nuget\\packages\\system.collections.immutable\\8.0.0\\system.collections.immutable.8.0.0.nupkg.sha512",
     "C:\\Users\\skyli\\.nuget\\packages\\system.diagnostics.diagnosticsource\\5.0.0\\system.diagnostics.diagnosticsource.5.0.0.nupkg.sha512",
     "C:\\Users\\skyli\\.nuget\\packages\\system.reflection.metadata\\8.0.0\\system.reflection.metadata.8.0.0.nupkg.sha512"

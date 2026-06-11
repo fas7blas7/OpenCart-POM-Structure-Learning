@@ -19,6 +19,15 @@ namespace TestProject.Pages
             Click(addButton);
         }
 
+        public void AddAllProducts()
+        {
+            var products = FindElements(InventoryItem);
+            foreach (var product in products)
+            {
+                product.FindElement(By.TagName("button")).Click();
+            }
+        }
+
         public void RemoveProduct(string productName)
         {
             var removeButton = By.XPath($"//div[text()='{productName}']" +

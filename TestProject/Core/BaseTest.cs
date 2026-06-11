@@ -6,8 +6,8 @@ namespace TestProject.Core
     public abstract class BaseTest
     {
         protected IWebDriver driver;
-
-
+        protected const string BaseUrl = "https://www.saucedemo.com/";
+        
         [SetUp]
         public void Setup()
         {
@@ -24,6 +24,7 @@ namespace TestProject.Core
             driver = new ChromeDriver(options);
 
             driver.Manage().Window.Size = new System.Drawing.Size(1920, 1080);
+            driver.Navigate().GoToUrl(BaseUrl);
         }
 
         [TearDown]

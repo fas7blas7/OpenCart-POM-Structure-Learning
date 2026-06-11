@@ -1,4 +1,5 @@
 ﻿using TestProject.Core;
+using TestProject.Flows;
 using TestProject.Pages;
 
 namespace TestProject.Tests
@@ -6,14 +7,12 @@ namespace TestProject.Tests
 
     public class InventoryTests : BaseTest
     {
-        private const string BaseUrl = "https://www.saucedemo.com/";
-
         [Test]
         public void AddToCartByName()
         {
             driver.Navigate().GoToUrl(BaseUrl);
-            var loginPage = new LoginPage(driver);
-            loginPage.Login("standard_user", "secret_sauce");
+            var loginFlow = new LoginFlow(driver);
+            loginFlow.LoginAsStandardUser();
 
             var inventoryPage = new InventoryPage(driver);
             inventoryPage.IsPageLoaded();
@@ -25,8 +24,8 @@ namespace TestProject.Tests
         public void RemoveFromCart()
         {
             driver.Navigate().GoToUrl(BaseUrl);
-            var loginPage = new LoginPage(driver);
-            loginPage.Login("standard_user", "secret_sauce");
+            var loginFlow = new LoginFlow(driver);
+            loginFlow.LoginAsStandardUser();
 
             var inventoryPage = new InventoryPage(driver);
             inventoryPage.IsPageLoaded();

@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\tests\\logintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:tests\\logintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\flows\\loginflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:flows\\loginflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\tests\\checkouttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:tests\\checkouttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\pages\\checkoutpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:pages\\checkoutpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\pages\\checkoutoverviewpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:pages\\checkoutoverviewpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|c:\\users\\skyli\\desktop\\pom project\\testproject\\pages\\checkoutinfopage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C64610-488D-AA8D-59AF-87C40156CD64}|TestProject.csproj|solutionrelative:pages\\checkoutinfopage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,36 +30,75 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginTests.cs",
+              "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\LoginTests.cs",
+              "RelativeDocumentMoniker": "Tests\\LoginTests.cs",
+              "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\LoginTests.cs",
+              "RelativeToolTip": "Tests\\LoginTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:27:36.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginFlow.cs",
+              "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Flows\\LoginFlow.cs",
+              "RelativeDocumentMoniker": "Flows\\LoginFlow.cs",
+              "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Flows\\LoginFlow.cs",
+              "RelativeToolTip": "Flows\\LoginFlow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:06:22.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CheckoutInfoPage.cs",
+              "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CheckoutInfoPage.cs",
+              "RelativeDocumentMoniker": "Pages\\CheckoutInfoPage.cs",
+              "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CheckoutInfoPage.cs",
+              "RelativeToolTip": "Pages\\CheckoutInfoPage.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:42:16.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckoutTests.cs",
+              "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\CheckoutTests.cs",
+              "RelativeDocumentMoniker": "Tests\\CheckoutTests.cs",
+              "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\CheckoutTests.cs",
+              "RelativeToolTip": "Tests\\CheckoutTests.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwFcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:35:51.609Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CheckoutPage.cs",
-              "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CheckoutPage.cs",
-              "RelativeDocumentMoniker": "Pages\\CheckoutPage.cs",
-              "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CheckoutPage.cs",
-              "RelativeToolTip": "Pages\\CheckoutPage.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "CheckoutOverviewPage.cs",
+              "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CheckoutOverviewPage.cs",
+              "RelativeDocumentMoniker": "Pages\\CheckoutOverviewPage.cs",
+              "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Pages\\CheckoutOverviewPage.cs",
+              "RelativeToolTip": "Pages\\CheckoutOverviewPage.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBoAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-10T15:00:18.049Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CheckoutTests.cs",
-              "DocumentMoniker": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\CheckoutTests.cs",
-              "RelativeDocumentMoniker": "Tests\\CheckoutTests.cs",
-              "ToolTip": "C:\\Users\\skyli\\Desktop\\POM Project\\TestProject\\Tests\\CheckoutTests.cs*",
-              "RelativeToolTip": "Tests\\CheckoutTests.cs*",
-              "ViewState": "AgIAADEAAAAAAAAAAAAIwEcAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-10T14:59:49.333Z",
+              "WhenOpened": "2026-06-11T13:37:55.357Z",
               "EditorCaption": ""
             },
             {

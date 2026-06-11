@@ -19,6 +19,14 @@ namespace TestProject.Core
             return wait.Until(d => d.FindElement(locator));
         }
 
+        protected IWebElement WaitForClickable(By locator)
+        {
+            return wait.Until(driver => 
+            { var element = driver.FindElement(locator);
+                return element.Enabled && element.Displayed ? element : null;
+            });
+        }
+
         protected void Click(By locator)
         {
             Find(locator).Click();
@@ -40,6 +48,5 @@ namespace TestProject.Core
         {
             return driver.FindElements(locator);
         }
-
     }
 }
